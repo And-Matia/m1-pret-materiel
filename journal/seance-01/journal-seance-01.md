@@ -127,4 +127,4 @@ Temps compté depuis le début de la séance.
 - [x] Un `label` pour chaque champ
 - [x] Captures à 360, 768 et 1280 px
 - [x] `style.css` vide : Bootstrap a suffi
-- [ ] Push et tag `seance-01` : pas encore faits
+- [x] Push et tag `seance-01` : pas encore faits
