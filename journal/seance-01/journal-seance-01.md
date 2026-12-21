@@ -1,14 +1,14 @@
 # Journal de la séance 1 : HTML, CSS et Bootstrap
 
-    | | |
+| | |
 |---|---|
 | **Numéro ETU** | ETU003250 |
-| **Nom et prénom** | ANDRIANARISON Randy Herinala Matia
+| **Nom et prénom** | ANDRIANARISON Randy Herinala Matia |
 | **Date** | 21/12/2026 |
-| **Durée réelle** | 1 h 50|
+| **Durée réelle** | 1 h 50 |
 | **Dépôt public** | https://github.com/And-Matia/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | complete ste plait |
+| **Dernier commit** | `5784bca` |
 
 
 ---
