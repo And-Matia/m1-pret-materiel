@@ -8,7 +8,7 @@
 | **Durée réelle** | 1 h 50 |
 | **Dépôt public** | https://github.com/And-Matia/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | `5784bca` |
+| **Dernier commit** | `1bc1b4d` (captures), suivi du commit de ce journal |
 
 
 ---
@@ -36,10 +36,13 @@ Temps compté depuis le début de la séance.
 | 21:40 | 2 | Formulaire, essai avec un champ vide et un e-mail sans @ | Aucune | Le navigateur bloque l'envoi tout seul grâce à `required` et `type="email"` |
 | 21:55 | 3 | Navbar, tableau et pastilles sur `liste.html`, petite page d'accueil | Le bouton de repli ne faisait rien | `data-bs-target` doit reprendre l'`id` du menu |
 | 22:05 | 3 | Formulaire avec `form-control` et `form-select` | Les deux dates restaient l'une sous l'autre | Classe `row g-3` ajoutée sur `form`, parent des `col-md-6` |
-| 22:20 | 4 | Tests et captures à 360, 768 et 1280 px | Le tableau dépasse à 360 px | Tableau placé dans une `div` `table-responsive` |
-| 22:30 | 5 | Page détail avec une `card` et un `list-group`, captures | La pastille passe sous le titre à 360 px | Laissé ainsi, ça reste lisible |
+| 22:20 | 4 | Tests à 360, 768 et 1280 px | Le tableau dépasse à 360 px | Tableau placé dans une `div` `table-responsive` |
+| 22:30 | 5 | Page détail avec une `card` et un `list-group` | La pastille passe sous le titre à 360 px | Laissé ainsi, ça reste lisible |
 | 22:40 | 6 | Défi A : bouton de thème et `js/theme.js` | Le thème revient en clair quand on change de page | Choix enregistré dans `localStorage` |
 | 22:50 | Fin | Validation HTML, auto-évaluation et relecture du journal | Aucune | |
+| 23:43 | Captures | Première série enregistrée à 360, 768 et 1280 px | Le bouton de thème manque sur les captures claires | Série refaite à 00:27 |
+| 00:04 (22/12) | Rendu | Commits créés à la suite, une fois tous les fichiers terminés | Leurs heures ne correspondent pas aux étapes ci-dessus | Dates réelles gardées, écart noté ici |
+| 00:27 (22/12) | Captures | Toute la série refaite avec le bouton de thème | Aucune | |
 
 ### Questions posées par le TP
 
@@ -95,7 +98,7 @@ Temps compté depuis le début de la séance.
 
 - **Défi choisi** : A, thème sombre
 - **Démarche suivie** : un bouton dans la navbar et `js/theme.js`, qui change `data-bs-theme` sur `html` et garde le choix dans `localStorage`.
-- **Résultat** : `captures/liste-1280-sombre.png`. Les autres captures datent des parties 4 et 5, avant l'ajout du bouton.
+- **Résultat** : `captures/liste-1280-sombre.png`. Les autres captures sont en thème clair. À 360 px, le bouton est rangé dans le menu replié.
 - **Limite constatée** : le script est en fin de page, donc la page peut apparaître en clair un court instant.
 
 ---
@@ -127,4 +130,4 @@ Temps compté depuis le début de la séance.
 - [x] Un `label` pour chaque champ
 - [x] Captures à 360, 768 et 1280 px
 - [x] `style.css` vide : Bootstrap a suffi
-- [x] Push et tag `seance-01` : pas encore faits
+- [x] Push et tag `seance-01`
