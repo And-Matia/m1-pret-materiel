@@ -31,10 +31,10 @@ Temps compté depuis le début de la séance.
 
 | Temps | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| 21:00 | Mise en place | Dossiers, fichiers vides, premier commit | Git n'enregistre pas le dossier `captures` vide | Ajout d'un fichier `.gitkeep` |
+| 21:00 | Mise en place | Dossiers, fichiers vides (premier commit, le README, à 22:08) | Git n'enregistre pas le dossier `captures` vide | Ajout d'un fichier `.gitkeep` |
 | 21:25 | 1 | Trous de `liste.html` remplis, trois équipements ajoutés | Hésitation entre `header` et `head` | `head` contient les réglages, `header` est le haut de page visible |
-| 21:55 | 3 | Navbar, tableau et pastilles sur `liste.html`, petite page d'accueil | Le bouton de repli ne faisait rien | `data-bs-target` doit reprendre l'`id` du menu |
 | 21:40 | 2 | Formulaire, essai avec un champ vide et un e-mail sans @ | Aucune | Le navigateur bloque l'envoi tout seul grâce à `required` et `type="email"` |
+| 21:55 | 3 | Navbar, tableau et pastilles sur `liste.html`, petite page d'accueil | Le bouton de repli ne faisait rien | `data-bs-target` doit reprendre l'`id` du menu |
 | 22:05 | 3 | Formulaire avec `form-control` et `form-select` | Les deux dates restaient l'une sous l'autre | Classe `row g-3` ajoutée sur `form`, parent des `col-md-6` |
 | 22:20 | 4 | Tests et captures à 360, 768 et 1280 px | Le tableau dépasse à 360 px | Tableau placé dans une `div` `table-responsive` |
 | 22:30 | 5 | Page détail avec une `card` et un `list-group`, captures | La pastille passe sous le titre à 360 px | Laissé ainsi, ça reste lisible |
